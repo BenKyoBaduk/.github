@@ -2,7 +2,7 @@
 
 
 
-We are building the future of Go education. 
+We are building the future of Go/Baduk content & education. 
 
 
 
